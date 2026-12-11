@@ -1,6 +1,8 @@
 name: Qwen4 Control Windows build
 
 on:
+  push:
+    branches: [fix/qwen4-unsloth-dual-hash]
   pull_request:
     branches: [main]
     paths:
